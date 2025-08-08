@@ -1,0 +1,10 @@
+node_modules/
+vendor/
+*.log
+*.zip
+*.mp4
+*.mov
+*.psd
+*.ai
+.DS_Store
+.env
